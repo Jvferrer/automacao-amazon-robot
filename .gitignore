@@ -1,0 +1,8 @@
+results/
+*.log
+*.xml
+*.html
+__pycache__/
+venv/
+.env
+cl
